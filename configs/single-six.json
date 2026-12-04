@@ -1,0 +1,208 @@
+{
+  "name": "极客营 · 六轴姿态实验室",
+  "geometry_verified": false,
+  "calibration_verified": false,
+  "stale_ms": 100,
+  "base_height_m": 0.1,
+  "joints": [
+    {
+      "name": "J1",
+      "motor_id": 1,
+      "model": "HTDW-6036-02-DNE",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.12,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.049,
+      "arm": "left",
+      "observed_model_prefix": "6036_0"
+    },
+    {
+      "name": "J2",
+      "motor_id": 2,
+      "model": "HTDW-6036-02-DNE",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.26,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.049,
+      "arm": "left",
+      "observed_model_prefix": "6036_0"
+    },
+    {
+      "name": "J3",
+      "motor_id": 3,
+      "model": "HTDW-5036-02-DNE",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.22,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.043,
+      "arm": "left",
+      "observed_model_prefix": "5036_0"
+    },
+    {
+      "name": "J4",
+      "motor_id": 4,
+      "model": "HTDW-4530-02-DNE",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.1,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.038,
+      "arm": "left",
+      "observed_model_prefix": "4530_0"
+    },
+    {
+      "name": "J5",
+      "motor_id": 5,
+      "model": "HTDW-4530-02-DNE",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.14,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.038,
+      "arm": "left",
+      "observed_model_prefix": "4530_0"
+    },
+    {
+      "name": "J6",
+      "motor_id": 6,
+      "model": "HTDW-3532-02-DNE",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.08,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.032,
+      "arm": "left",
+      "observed_model_prefix": "3532_0"
+    }
+  ],
+  "arms": [
+    {
+      "id": "left",
+      "name": "单臂",
+      "base_m": [
+        0,
+        0.1,
+        0
+      ]
+    }
+  ],
+  "blocked_motor_ids": [],
+  "commissioning_note": "已验证 CAN ID 1～6 独立应答。角度为未校准的原始换算值，三维几何仅作示意。"
+}

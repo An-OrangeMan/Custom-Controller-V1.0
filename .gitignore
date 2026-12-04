@@ -1,0 +1,85 @@
+# Python cache, environments and test output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Per-device calibration and local configuration
+*.zero.json
+*.zero.json.*
+*.local.json
+*.local.toml
+*.local.yaml
+*.local.yml
+
+# Credentials and private environment settings
+.env
+.env.*
+!.env.example
+.ssh/
+.gnupg/
+.netrc
+.git-credentials
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Runtime output, archives and backups
+*.log
+*.pid
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+logs/
+recordings/
+exports/
+tmp/
+backups/
+axis*-*.csv
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Personal deployment / commissioning history: keep locally
+/DEPLOY-MANIFEST.json
+/DEPLOYMENT_X5.md
+/VERIFICATION.md
+/*_VERIFICATION.md
+/*_LIVE_CHECK.json
+/*_DISCOVERY.json
+/HARDWARE_CHECK_*.json
+/MOTOR_ID_*_COMMISSIONING.json
+/SIX_AXIS.md
+/DUAL_ARM.md
+/SEVEN_AXIS.md
+/SEVEN_AXIS_ZERO_DESIGN.md
+/connect-x5.cmd
+/极客营方案_RDKX5七轴采集与3D上位机.md
+
+# Vendor manuals are not included in the source distribution
+*.pdf
+
+# Editor, OS and build output; keep web/vendor tracked
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+node_modules/
+dist/

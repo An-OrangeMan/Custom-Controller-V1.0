@@ -1,0 +1,13 @@
+[Unit]
+Description=Geekcamp seven-axis SocketCAN viewer
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Custom Controller
+ExecStart=/usr/bin/python3 "%h/Custom Controller/server.py" --mode socketcan --interface can0
+Restart=on-failure
+RestartSec=3
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

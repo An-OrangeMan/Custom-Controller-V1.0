@@ -1,0 +1,449 @@
+{
+  "name": "极客营 · 双臂姿态实验室",
+  "geometry_verified": false,
+  "calibration_verified": false,
+  "stale_ms": 100,
+  "base_height_m": 0.1,
+  "joints": [
+    {
+      "name": "L1",
+      "motor_id": 1,
+      "model": "HTDW-6036-02-DNE",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.12,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.049,
+      "arm": "left"
+    },
+    {
+      "name": "L2",
+      "motor_id": 2,
+      "model": "HTDW-6036-02-DNE",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.26,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.049,
+      "arm": "left"
+    },
+    {
+      "name": "L3",
+      "motor_id": 3,
+      "model": "HTDW-5036-02-DNE",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.22,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.043,
+      "arm": "left"
+    },
+    {
+      "name": "L4",
+      "motor_id": 4,
+      "model": "HTDW-4530-02-DNE",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.1,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.038,
+      "arm": "left"
+    },
+    {
+      "name": "L5",
+      "motor_id": 5,
+      "model": "HTDW-4530-02-DNE",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.14,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.038,
+      "arm": "left"
+    },
+    {
+      "name": "L6",
+      "motor_id": 6,
+      "model": "HTDW-3532-02-DNE",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.08,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.032,
+      "arm": "left"
+    },
+    {
+      "name": "L7",
+      "motor_id": 7,
+      "model": "HTDW-3532-02-DNE",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.1,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.032,
+      "arm": "left"
+    },
+    {
+      "name": "R1",
+      "motor_id": 8,
+      "model": "HTDW-6036-02-DNE",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.12,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.049,
+      "arm": "right"
+    },
+    {
+      "name": "R2",
+      "motor_id": 9,
+      "model": "HTDW-6036-02-DNE",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.26,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.049,
+      "arm": "right"
+    },
+    {
+      "name": "R3",
+      "motor_id": 10,
+      "model": "HTDW-5036-02-DNE",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.22,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.043,
+      "arm": "right"
+    },
+    {
+      "name": "R4",
+      "motor_id": 11,
+      "model": "HTDW-4530-02-DNE",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.1,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.038,
+      "arm": "right"
+    },
+    {
+      "name": "R5",
+      "motor_id": 12,
+      "model": "HTDW-4530-02-DNE",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.14,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.038,
+      "arm": "right"
+    },
+    {
+      "name": "R6",
+      "motor_id": 13,
+      "model": "HTDW-3532-02-DNE",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.08,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.032,
+      "arm": "right"
+    },
+    {
+      "name": "R7",
+      "motor_id": 14,
+      "model": "HTDW-3532-02-DNE",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "origin_m": [
+        0,
+        0,
+        0
+      ],
+      "origin_rpy_deg": [
+        0,
+        0,
+        0
+      ],
+      "link_m": [
+        0,
+        0.1,
+        0
+      ],
+      "zero_turn": 0,
+      "sign": 1,
+      "ratio": 1,
+      "radius_m": 0.032,
+      "arm": "right"
+    }
+  ],
+  "arms": [
+    {
+      "id": "left",
+      "name": "左臂",
+      "base_m": [
+        -0.28,
+        0.1,
+        0
+      ]
+    },
+    {
+      "id": "right",
+      "name": "右臂",
+      "base_m": [
+        0.28,
+        0.1,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light"><title>AXIS / 14 · 极客营姿态实验室</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="importmap">{"imports":{"three":"/vendor/three.module.js"}}</script>
+</head>
+<body>
+  <aside class="rail"><a class="brand" href="#" aria-label="AXIS 首页">A<span>·</span></a><div class="rail-line"></div><div class="rail-word">MOTION LAB</div><div class="rail-foot">14<br><span>AXES</span></div></aside>
+  <div class="shell">
+    <header class="topbar"><div class="wordmark">AXIS <span>/ 14</span><i></i><span class="camp">极客营 · 姿态实验室</span></div><div class="header-right"><span class="pill" id="connection"><b></b>正在连接</span><button class="button compact" id="connect-help">连接指南 ↗</button></div></header>
+    <main>
+      <section class="intro"><div><div class="eyebrow">TWO ARMS. FOURTEEN AXES.</div><h1>让每一度运动，<em>被看见。</em></h1><p>高擎 S2 双臂十四轴控制器 · RDK X5 角度采集 · 三维姿态观察</p></div><div class="intro-code">S2 × RDK X5<span>CLASSIC CAN · 1 Mbps</span></div></section>
+      <div id="banner" class="banner" role="status">正在读取采集服务。真实模式下不会使用模拟角度补齐丢失数据。</div>
+      <section class="stats" aria-label="采集概况">
+        <article><span>数据来源</span><strong id="source-label">等待服务</strong><small id="source-detail">—</small></article>
+        <article><span id="online-title">在线关节</span><strong><b id="online-count">0</b><i>/ 14</i></strong><small id="online-note">等待反馈</small></article>
+        <article><span>最慢轴接收频率</span><strong><b id="sample-rate">—</b><i>Hz</i></strong><small>最近 1 秒状态帧统计</small></article>
+        <article><span>最大反馈年龄</span><strong><b id="data-age">—</b><i>ms</i></strong><small>X5 接收时间，非网络延迟</small></article>
+      </section>
+      <section class="zero-panel" aria-label="竖直零位设置">
+        <div><span class="eyebrow">VERTICAL ZERO</span><h2 id="zero-status">尚未设置竖直零位</h2><p>将机械臂摆成竖直向上并保持静止，设置当前位置为所有关节共同的参考零位。</p><small id="zero-readiness">等待有效反馈。</small><p id="zero-message" role="status"></p></div>
+        <button class="button" id="set-zero" disabled>设置当前位置为零点</button>
+      </section>
+      <section class="workspace">
+        <div class="scene-card">
+          <div class="panel-heading"><div><span class="eyebrow">POSE VIEW</span><h2>控制器姿态 <span class="subtle" id="model-tag">示意模型</span></h2></div><div class="view-buttons" aria-label="观察视角"><button class="active" data-view="perspective">透视</button><button data-view="front">正视</button><button data-view="top">俯视</button></div></div>
+          <div id="viewport" aria-label="可拖动旋转的双臂十四轴控制器三维视图"><div id="scene-loading">正在构建双臂场景…</div><div class="scene-watermark">AXIS<span>14</span></div><div id="labels"></div><div class="scene-caption"><span class="small-dot"></span><span id="pose-caption">运动学示意 · 非实物 CAD</span></div><div class="scene-controls"><button id="home-view" title="恢复默认视角">↺ 复位视角</button><button id="toggle-trail" aria-pressed="true">轨迹 开</button><button id="toggle-axes" aria-pressed="false">轴向 关</button></div><div class="scene-hint">拖动旋转 · 滚轮缩放 · 右键平移</div></div>
+          <div class="scene-bottom dual-endpoints">
+            <div><span class="eyebrow">左臂末端 · 示意坐标</span><div class="coordinates"><span>X <b id="tcp-left-x">—</b></span><span>Y <b id="tcp-left-y">—</b></span><span>Z <b id="tcp-left-z">—</b></span><small>mm</small></div></div>
+            <div><span class="eyebrow">右臂末端 · 示意坐标</span><div class="coordinates"><span>X <b id="tcp-right-x">—</b></span><span>Y <b id="tcp-right-y">—</b></span><span>Z <b id="tcp-right-z">—</b></span><small>mm</small></div></div>
+          </div>
+        </div>
+        <aside class="joint-panel"><div class="panel-heading"><div><span class="eyebrow">JOINT TELEMETRY</span><h2>双臂状态</h2></div><span class="mono">L1–L7 / R1–R7</span></div><div id="joint-list"><section><h3 id="left-status">左臂 0/7 · 等待反馈</h3><div id="left-joints"></div></section><section><h3 id="right-status">右臂 0/7 · 等待反馈</h3><div id="right-joints"></div></section></div><div class="joint-foot"><span class="small-dot"></span><span id="calibration-note">角度标定状态待确认</span></div></aside>
+      </section>
+      <section class="lower-grid">
+        <div class="chart-card"><div class="panel-heading"><div><span class="eyebrow">MOTION HISTORY</span><h2>关节角度 <small>最近 12 秒</small></h2></div><button class="button compact" id="export-csv">导出 CSV ↓</button></div><div class="legend" id="chart-legend"></div><canvas id="chart" role="img" aria-label="十四个关节最近12秒的角度变化，单位度"></canvas></div>
+        <div class="lab-card"><div class="panel-heading"><div><span class="eyebrow">EXPLORATION</span><h2>姿态实验台</h2></div><span class="subtle">仅演示</span></div><p id="lab-note">未连接实物时，探索关节如何影响整体姿态。</p><div class="segmented"><button class="active" id="auto-mode">自动演示</button><button id="manual-mode">手动探索</button></div><label class="slider-label" for="joint-selector">选择关节 <select id="joint-selector"></select></label><div class="slider-value"><b id="slider-degree">0.0</b><span>°</span></div><input id="joint-slider" type="range" min="-150" max="150" step="0.5" value="0" aria-label="所选关节演示角度"><div class="slider-bounds"><span>−150°</span><span>+150°</span></div><button class="button full" id="zero-pose">演示模型回零</button><p class="lab-foot">这里的操作仅改变演示模型，不向电机发送命令。</p></div>
+      </section>
+      <footer><span><b>GEEKCAMP</b> / 从物理运动到数字姿态</span><span id="footer-status">等待采集服务</span></footer>
+    </main>
+  </div>
+  <dialog id="help-dialog"><div class="dialog-top"><div><span class="eyebrow">CONNECT YOUR CONTROLLER</span><h2>通过 SSH 查看真实姿态</h2></div><button id="close-help" aria-label="关闭连接指南">×</button></div><ol><li><b>在 X5 上启动采集服务</b><p>已有周期反馈时，保持只读监听：</p><code>python3 server.py --mode socketcan --interface can0</code></li><li><b>在电脑上建立 SSH 隧道</b><p>将用户名和 IP 替换为你的实际信息，保持终端打开：</p><code>ssh -N -o ExitOnForwardFailure=yes -L 18765:127.0.0.1:8765 用户名@X5_IP</code></li><li><b>打开电脑浏览器</b><code>http://127.0.0.1:18765</code></li></ol><p class="dialog-note">页面提供姿态观察与软件零位保存。若电机尚未配置周期反馈，请按方案使用 enable-feedback.py 开启反馈。首次上电仍需核对电机协议、零位和轴向。</p></dialog>
+  <dialog id="zero-dialog" aria-labelledby="zero-dialog-title"><h2 id="zero-dialog-title">设置竖直参考零位</h2><p id="zero-dialog-copy"></p><p>只保存显示角度的参考位置，不会驱动机械臂运动。轴向、传动比及连杆尺寸仍需单独核对。</p><p id="zero-error" role="alert"></p><div class="zero-actions"><button class="button" id="cancel-zero">取消</button><button class="button" id="confirm-zero">已竖直放好，保存零位</button></div></dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
